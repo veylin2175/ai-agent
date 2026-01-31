@@ -1,0 +1,6 @@
+# ENV
+.env
+/config/local.example.yml
+
+# Browser data
+data
