@@ -3,8 +3,6 @@ package interpreter
 import (
 	"encoding/json"
 	"fmt"
-	"log"
-
 	"github.com/playwright-community/playwright-go"
 )
 
@@ -36,7 +34,7 @@ func (i *Interpreter) Snapshot() ([]Element, error) {
 		Timeout: playwright.Float(15000),
 	})
 	if err != nil {
-		log.Printf("Предупреждение: страница не полностью загрузилась за 15с: %v", err)
+		fmt.Println("Предупреждение: страница не полностью загрузилась за 15с")
 	}
 
 	resultHandle, err := i.page.EvaluateHandle(`

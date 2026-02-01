@@ -83,7 +83,7 @@ func (e *PlaywrightExecutor) Execute(a *core.Action) error {
 		loc := e.page.Locator(sel).First()
 
 		if err = loc.ScrollIntoViewIfNeeded(); err != nil {
-			log.Printf("Предупреждение: не удалось проскроллить к элементу: %v", err)
+			fmt.Println("Предупреждение: не удалось проскроллить к элементу")
 		}
 
 		time.Sleep(300 * time.Millisecond)
@@ -121,7 +121,7 @@ func (e *PlaywrightExecutor) Execute(a *core.Action) error {
 		loc := e.page.Locator(sel).First()
 
 		if err = loc.ScrollIntoViewIfNeeded(); err != nil {
-			log.Printf("Предупреждение: не удалось проскроллить к полю ввода: %v", err)
+			fmt.Println("Предупреждение: не удалось проскроллить к полю ввода")
 		}
 
 		time.Sleep(300 * time.Millisecond)
